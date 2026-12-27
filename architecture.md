@@ -222,7 +222,7 @@ erDiagram
 | `/team/[slug]` | `app/team/[slug]/page.tsx` | Dynamic Server Component | Matches `oldSlug` (supporting `?id=` suffix) and redirects to `/team/member/[slug]` |
 | `/intern` | `app/intern/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
 | `/launchpad` | `app/launchpad/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
-  `/intern` | `app/recuitment2027/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
+  `/intern` | `app/execom2027/route.ts` | Route Handler (`GET`) | `307` redirect to Google Form |
 | `/robots.txt` | `app/robots.ts` | Metadata Route | Allows `/` and points to sitemap |
 | `/sitemap.xml` | `app/sitemap.ts` | Metadata Route | Lists `/`, `/events/upcoming`, `/events/previous`, `/team`, `/about` |
 | `404` (Not Found) | `app/not-found.tsx` | Client Component | Custom branded 404 page for unmatched routes and `notFound()` calls |
